@@ -2274,11 +2274,3 @@ min-height: 94px;
   }
 }
 
-/* iOS Safari: prevent transformed gradient text from rendering transparent */
-@supports (-webkit-touch-callout: none) {
-  .preloader-welcome-stage h1 {
-    background-image: none !important;
-    color: #f4f1e9 !important;
-    -webkit-text-fill-color: #f4f1e9 !important;
-  }
-}
